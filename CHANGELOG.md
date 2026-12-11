@@ -1,3 +1,10 @@
+# [4.1.0](https://github.com/nrccua/dls/compare/v4.0.0...v4.1.0) (2026-12-11)
+
+
+### Features
+
+* Add military color tokens ([8a702c9](https://github.com/nrccua/dls/commit/8a702c9ba6bdd640507d5832d0225ef0ef44f65e))
+
 # [4.0.0](https://github.com/nrccua/dls/compare/v3.0.2...v4.0.0) (2026-11-12)
 
 
