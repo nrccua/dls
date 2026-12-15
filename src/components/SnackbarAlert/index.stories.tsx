@@ -32,38 +32,36 @@ const Template: StoryFn<AlertContextProviderProps> = (props: AlertContextProvide
       <AlertContext.Consumer>
         {({ actions }): ReactElement<unknown> => (
           <Grid container spacing={2}>
-            {(['error', 'info', 'warning', 'success'] as VariantType[]).map(
-              (variant): ReactElement<unknown> => (
-                <Grid key={variant}>
-                  <Button
-                    onClick={async (): Promise<void> => {
-                      const newCounter = counter + 1;
+            {(['error', 'info', 'warning', 'success'] as VariantType[]).map((variant): ReactElement<unknown> => (
+              <Grid key={variant}>
+                <Button
+                  onClick={async (): Promise<void> => {
+                    const newCounter = counter + 1;
 
-                      setCounter(newCounter);
+                    setCounter(newCounter);
 
-                      await actions.addAlert({
-                        message: (
-                          <span>
-                            Alert number {newCounter} with&nbsp;
-                            <b>
-                              <i>
-                                <u>html content</u>
-                              </i>
-                            </b>
-                            .
-                          </span>
-                        ),
-                        options: {
-                          variant,
-                        },
-                      });
-                    }}
-                  >
-                    {`Show ${startCase(variant)}`}
-                  </Button>
-                </Grid>
-              ),
-            )}
+                    await actions.addAlert({
+                      message: (
+                        <span>
+                          Alert number {newCounter} with&nbsp;
+                          <b>
+                            <i>
+                              <u>html content</u>
+                            </i>
+                          </b>
+                          .
+                        </span>
+                      ),
+                      options: {
+                        variant,
+                      },
+                    });
+                  }}
+                >
+                  {`Show ${startCase(variant)}`}
+                </Button>
+              </Grid>
+            ))}
           </Grid>
         )}
       </AlertContext.Consumer>
@@ -137,38 +135,36 @@ const ThemeStoryComponent: FC<Partial<AlertContextProviderProps>> = props => {
       <AlertContext.Consumer>
         {({ actions }): ReactElement<unknown> => (
           <Grid container spacing={2}>
-            {(['error', 'info', 'warning', 'success'] as VariantType[]).map(
-              (variant): ReactElement<unknown> => (
-                <Grid key={variant}>
-                  <Button
-                    onClick={async (): Promise<void> => {
-                      const newCounter = counter + 1;
+            {(['error', 'info', 'warning', 'success'] as VariantType[]).map((variant): ReactElement<unknown> => (
+              <Grid key={variant}>
+                <Button
+                  onClick={async (): Promise<void> => {
+                    const newCounter = counter + 1;
 
-                      setCounter(newCounter);
+                    setCounter(newCounter);
 
-                      await actions.addAlert({
-                        message: (
-                          <span>
-                            Alert number {newCounter} with&nbsp;
-                            <b>
-                              <i>
-                                <u>html content</u>
-                              </i>
-                            </b>
-                            .
-                          </span>
-                        ),
-                        options: {
-                          variant,
-                        },
-                      });
-                    }}
-                  >
-                    {`Show ${startCase(variant)}`}
-                  </Button>
-                </Grid>
-              ),
-            )}
+                    await actions.addAlert({
+                      message: (
+                        <span>
+                          Alert number {newCounter} with&nbsp;
+                          <b>
+                            <i>
+                              <u>html content</u>
+                            </i>
+                          </b>
+                          .
+                        </span>
+                      ),
+                      options: {
+                        variant,
+                      },
+                    });
+                  }}
+                >
+                  {`Show ${startCase(variant)}`}
+                </Button>
+              </Grid>
+            ))}
           </Grid>
         )}
       </AlertContext.Consumer>
