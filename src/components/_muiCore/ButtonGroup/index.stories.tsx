@@ -23,19 +23,17 @@ const ButtonGroupChildren = (): ReactElement<unknown> => {
 
   return (
     <>
-      {buttonLabels.map(
-        (buttonLabel): ReactElement<unknown> => (
-          <Button
-            key={buttonLabel}
-            onClick={(): void => {
-              setActive(buttonLabel);
-            }}
-            variant={active === buttonLabel ? 'contained' : 'outlined'}
-          >
-            {buttonLabel}
-          </Button>
-        ),
-      )}
+      {buttonLabels.map((buttonLabel): ReactElement<unknown> => (
+        <Button
+          key={buttonLabel}
+          onClick={(): void => {
+            setActive(buttonLabel);
+          }}
+          variant={active === buttonLabel ? 'contained' : 'outlined'}
+        >
+          {buttonLabel}
+        </Button>
+      ))}
     </>
   );
 };

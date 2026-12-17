@@ -62,20 +62,18 @@ export const DataTable = <T,>({
     <Table>
       <TableHead>
         <TableRow>
-          {columns.map(
-            (column, i): ReactElement<unknown> => (
-              <TableCellHead
-                color={color}
-                currentSortObject={currentSortObject}
-                key={column.label || i}
-                onChangeSort={onChangeSort}
-                sortBy={column.sortBy}
-                style={column.style}
-              >
-                {column.label || ''}
-              </TableCellHead>
-            ),
-          )}
+          {columns.map((column, i): ReactElement<unknown> => (
+            <TableCellHead
+              color={color}
+              currentSortObject={currentSortObject}
+              key={column.label || i}
+              onChangeSort={onChangeSort}
+              sortBy={column.sortBy}
+              style={column.style}
+            >
+              {column.label || ''}
+            </TableCellHead>
+          ))}
         </TableRow>
       </TableHead>
 
@@ -84,13 +82,11 @@ export const DataTable = <T,>({
           /* eslint-disable react/no-array-index-key */
           const children = (
             <TableRow hover key={i}>
-              {columns.map(
-                (column, y): ReactElement<unknown> => (
-                  <TableCellBody key={column.label || y} style={column.style}>
-                    {column.renderValue(item)}
-                  </TableCellBody>
-                ),
-              )}
+              {columns.map((column, y): ReactElement<unknown> => (
+                <TableCellBody key={column.label || y} style={column.style}>
+                  {column.renderValue(item)}
+                </TableCellBody>
+              ))}
             </TableRow>
           );
           /* eslint-enable react/no-array-index-key */
